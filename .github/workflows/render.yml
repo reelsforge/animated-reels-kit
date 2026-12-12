@@ -1,0 +1,61 @@
+name: render
+
+on:
+  push:
+    paths:
+      - "films/**"
+      - "toon/**"
+      - "audio/**"
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: film slug
+        default: slinky
+
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            librsvg2-bin ffmpeg espeak-ng fontconfig \
+            fonts-dejavu-core fonts-liberation fonts-urw-base35 \
+            fonts-mplus fonts-roboto-slab fonts-courier-prime \
+            fonts-league-spartan fonts-gfs-didot
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python packages
+        run: |
+          pip install -r requirements.txt
+          pip install -r requirements-audio.txt
+
+      - name: Check the machine
+        run: python3 tools/check_setup.py
+
+      - name: Voice, timings and the mix
+        run: cd audio && ./build.sh ../films/${{ github.event.inputs.slug || 'slinky' }}
+
+      - name: Render the film
+        run: |
+          cd toon
+          PYTHONPATH=. python3 -m toon.stage.render \
+            toon.films.${{ github.event.inputs.slug || 'slinky' }}.film --workers 4
+
+      - name: Instagram copy and contact sheets
+        run: python3 tools/deliver.py ${{ github.event.inputs.slug || 'slinky' }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film
+          path: |
+            films/*/out/*.mp4
+            films/*/out/review/*.png
+            films/*/audio/mix.wav
+            films/*/timings.json

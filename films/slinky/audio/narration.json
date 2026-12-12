@@ -1,0 +1,152 @@
+{
+ "backend": "silent",
+ "segments": [
+  {
+   "index": 0,
+   "text": "Christmas, 1945. Americans are buying a spring. A dollar each. Twenty thousand of them.",
+   "start": 0.0,
+   "duration": 4.828,
+   "gap": 0.3,
+   "wav": "audio/voice/00.wav"
+  },
+  {
+   "index": 1,
+   "text": "Two years earlier, Richard James is a shipyard engineer in Philadelphia.",
+   "start": 5.128,
+   "duration": 3.793,
+   "gap": 0.12,
+   "wav": "audio/voice/01.wav"
+  },
+  {
+   "index": 2,
+   "text": "His job: stop a warship's instruments from shaking.",
+   "start": 9.041,
+   "duration": 2.759,
+   "gap": 0.12,
+   "wav": "audio/voice/02.wav"
+  },
+  {
+   "index": 3,
+   "text": "A box of spare parts falls off his shelf.",
+   "start": 11.919,
+   "duration": 3.103,
+   "gap": 0.12,
+   "wav": "audio/voice/03.wav"
+  },
+  {
+   "index": 4,
+   "text": "One spring does not roll. It walks.",
+   "start": 15.143,
+   "duration": 2.414,
+   "gap": 0.26,
+   "wav": "audio/voice/04.wav"
+  },
+  {
+   "index": 5,
+   "text": "Two years. Eighty feet of steel. Ninety-eight coils.",
+   "start": 17.816,
+   "duration": 2.759,
+   "gap": 0.12,
+   "wav": "audio/voice/05.wav"
+  },
+  {
+   "index": 6,
+   "text": "His wife Betty finds the name. Slinky. It means sleek.",
+   "start": 20.695,
+   "duration": 3.448,
+   "gap": 0.12,
+   "wav": "audio/voice/06.wav"
+  },
+  {
+   "index": 7,
+   "text": "He borrows five hundred dollars. He makes four hundred.",
+   "start": 24.263,
+   "duration": 3.103,
+   "gap": 0.12,
+   "wav": "audio/voice/07.wav"
+  },
+  {
+   "index": 8,
+   "text": "Nobody wants one. A store owner laughs at him.",
+   "start": 27.487,
+   "duration": 3.103,
+   "gap": 0.12,
+   "wav": "audio/voice/08.wav"
+  },
+  {
+   "index": 9,
+   "text": "An old beat-up spring? Kids want lights.",
+   "start": 30.71,
+   "duration": 2.414,
+   "gap": 0.12,
+   "wav": "audio/voice/09.wav"
+  },
+  {
+   "index": 10,
+   "text": "Gimbels takes a chance. Onto the shelf it goes.",
+   "start": 33.244,
+   "duration": 3.103,
+   "gap": 0.12,
+   "wav": "audio/voice/10.wav"
+  },
+  {
+   "index": 11,
+   "text": "Plain paper, next to the bright toys. Nothing sells.",
+   "start": 36.467,
+   "duration": 3.103,
+   "gap": 0.24,
+   "wav": "audio/voice/11.wav"
+  },
+  {
+   "index": 12,
+   "text": "So he builds a board. Tilts it. Lets it walk.",
+   "start": 39.811,
+   "duration": 3.448,
+   "gap": 0.12,
+   "wav": "audio/voice/12.wav"
+  },
+  {
+   "index": 13,
+   "text": "Four hundred springs. Ninety minutes.",
+   "start": 43.379,
+   "duration": 1.724,
+   "gap": 0.26,
+   "wav": "audio/voice/13.wav"
+  },
+  {
+   "index": 14,
+   "text": "By New Year, twenty thousand walk out of the store.",
+   "start": 45.363,
+   "duration": 3.448,
+   "gap": 0.12,
+   "wav": "audio/voice/14.wav"
+  },
+  {
+   "index": 15,
+   "text": "He never changed the spring. Not once.",
+   "start": 48.931,
+   "duration": 2.414,
+   "gap": 0.3,
+   "wav": "audio/voice/15.wav"
+  },
+  {
+   "index": 16,
+   "text": "The product was the same. Only the board was new.",
+   "start": 51.645,
+   "duration": 3.448,
+   "gap": 0.12,
+   "wav": "audio/voice/16.wav"
+  },
+  {
+   "index": 17,
+   "text": "Nobody buys a spring. They buy the walk.",
+   "start": 55.213,
+   "duration": 2.759,
+   "gap": 0.5,
+   "wav": "audio/voice/17.wav"
+  }
+ ],
+ "duration": 58.472,
+ "narration": "../films/slinky/audio/narration.wav",
+ "voice": "af_heart"
+}

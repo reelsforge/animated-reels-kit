@@ -1,0 +1,8 @@
+{
+ "mix": "../films/slinky/audio/scratch_mix.wav",
+ "duration": 285.71,
+ "lufs": -14.1,
+ "true_peak": -1.4,
+ "voice_margin_db": 0.0,
+ "voice": "placeholder silence"
+}

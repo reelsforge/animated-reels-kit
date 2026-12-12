@@ -127,6 +127,10 @@ def main(argv=None) -> int:
     ap.add_argument("--workers", type=int, default=1)
     ap.add_argument("--crf", type=int, default=17)
     ap.add_argument("--keep-frames", action="store_true")
+    ap.add_argument("--png-dir", default=None,
+                    help="write frames here and keep them (for rendering in chunks)")
+    ap.add_argument("--no-encode", action="store_true",
+                    help="render frames only; encode later with tools/encode_frames.py")
     args = ap.parse_args(argv)
 
     film = load_film(args.film)
@@ -152,7 +156,11 @@ def main(argv=None) -> int:
     frames = list(range(a, b))
     out_dir = Path(args.out or (_ROOT / "films" / film.slug / "out"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    frames_dir = Path(tempfile.mkdtemp(prefix="toonframes-"))
+    if args.png_dir:
+        frames_dir = Path(args.png_dir)
+        frames_dir.mkdir(parents=True, exist_ok=True)
+    else:
+        frames_dir = Path(tempfile.mkdtemp(prefix="toonframes-"))
 
     audio = Path(args.audio) if args.audio else None
     if audio is None:
@@ -180,11 +188,15 @@ def main(argv=None) -> int:
                 if i % 48 == 0:
                     print(f"  {i}/{len(jobs)}", flush=True)
 
+    if args.no_encode:
+        print(f"{len(frames)} frames -> {frames_dir} ({time.time()-t0:.1f}s)")
+        return 0
+
     name = film.slug.replace("-", "_")
     mp4 = out_dir / f"{name}.mp4"
     encode.encode(frames_dir, mp4, fps=FPS, crf=args.crf, audio=audio, start_number=a)
     print(f"film -> {mp4} ({time.time()-t0:.1f}s)")
-    if not args.keep_frames:
+    if not args.keep_frames and not args.png_dir:
         shutil.rmtree(frames_dir, ignore_errors=True)
     return 0
 

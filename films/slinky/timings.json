@@ -1,0 +1,1338 @@
+{
+ "slug": "slinky",
+ "fps": 24,
+ "duration": 58.472,
+ "total_frames": 1403,
+ "backend": "silent",
+ "voice": "af_heart",
+ "lines": [
+  {
+   "index": 0,
+   "text": "Christmas, 1945. Americans are buying a spring. A dollar each. Twenty thousand of them.",
+   "start": 0.0,
+   "end": 4.828,
+   "gap": 0.3
+  },
+  {
+   "index": 1,
+   "text": "Two years earlier, Richard James is a shipyard engineer in Philadelphia.",
+   "start": 5.128,
+   "end": 8.921,
+   "gap": 0.12
+  },
+  {
+   "index": 2,
+   "text": "His job: stop a warship's instruments from shaking.",
+   "start": 9.041,
+   "end": 11.8,
+   "gap": 0.12
+  },
+  {
+   "index": 3,
+   "text": "A box of spare parts falls off his shelf.",
+   "start": 11.919,
+   "end": 15.022,
+   "gap": 0.12
+  },
+  {
+   "index": 4,
+   "text": "One spring does not roll. It walks.",
+   "start": 15.143,
+   "end": 17.557,
+   "gap": 0.26
+  },
+  {
+   "index": 5,
+   "text": "Two years. Eighty feet of steel. Ninety-eight coils.",
+   "start": 17.816,
+   "end": 20.575,
+   "gap": 0.12
+  },
+  {
+   "index": 6,
+   "text": "His wife Betty finds the name. Slinky. It means sleek.",
+   "start": 20.695,
+   "end": 24.143,
+   "gap": 0.12
+  },
+  {
+   "index": 7,
+   "text": "He borrows five hundred dollars. He makes four hundred.",
+   "start": 24.263,
+   "end": 27.366,
+   "gap": 0.12
+  },
+  {
+   "index": 8,
+   "text": "Nobody wants one. A store owner laughs at him.",
+   "start": 27.487,
+   "end": 30.59,
+   "gap": 0.12
+  },
+  {
+   "index": 9,
+   "text": "An old beat-up spring? Kids want lights.",
+   "start": 30.71,
+   "end": 33.124,
+   "gap": 0.12
+  },
+  {
+   "index": 10,
+   "text": "Gimbels takes a chance. Onto the shelf it goes.",
+   "start": 33.244,
+   "end": 36.347,
+   "gap": 0.12
+  },
+  {
+   "index": 11,
+   "text": "Plain paper, next to the bright toys. Nothing sells.",
+   "start": 36.467,
+   "end": 39.57,
+   "gap": 0.24
+  },
+  {
+   "index": 12,
+   "text": "So he builds a board. Tilts it. Lets it walk.",
+   "start": 39.811,
+   "end": 43.259,
+   "gap": 0.12
+  },
+  {
+   "index": 13,
+   "text": "Four hundred springs. Ninety minutes.",
+   "start": 43.379,
+   "end": 45.103,
+   "gap": 0.26
+  },
+  {
+   "index": 14,
+   "text": "By New Year, twenty thousand walk out of the store.",
+   "start": 45.363,
+   "end": 48.811,
+   "gap": 0.12
+  },
+  {
+   "index": 15,
+   "text": "He never changed the spring. Not once.",
+   "start": 48.931,
+   "end": 51.345,
+   "gap": 0.3
+  },
+  {
+   "index": 16,
+   "text": "The product was the same. Only the board was new.",
+   "start": 51.645,
+   "end": 55.093,
+   "gap": 0.12
+  },
+  {
+   "index": 17,
+   "text": "Nobody buys a spring. They buy the walk.",
+   "start": 55.213,
+   "end": 57.972,
+   "gap": 0.5
+  }
+ ],
+ "words": [
+  {
+   "word": "Christmas,",
+   "start": 0.0,
+   "end": 0.421,
+   "line": 0
+  },
+  {
+   "word": "1945.",
+   "start": 0.49,
+   "end": 0.971,
+   "line": 0
+  },
+  {
+   "word": "Americans",
+   "start": 1.05,
+   "end": 1.531,
+   "line": 0
+  },
+  {
+   "word": "are",
+   "start": 1.609,
+   "end": 1.73,
+   "line": 0
+  },
+  {
+   "word": "buying",
+   "start": 1.749,
+   "end": 1.87,
+   "line": 0
+  },
+  {
+   "word": "a",
+   "start": 1.889,
+   "end": 2.01,
+   "line": 0
+  },
+  {
+   "word": "spring.",
+   "start": 2.029,
+   "end": 2.511,
+   "line": 0
+  },
+  {
+   "word": "A",
+   "start": 2.589,
+   "end": 2.709,
+   "line": 0
+  },
+  {
+   "word": "dollar",
+   "start": 2.729,
+   "end": 2.97,
+   "line": 0
+  },
+  {
+   "word": "each.",
+   "start": 3.009,
+   "end": 3.49,
+   "line": 0
+  },
+  {
+   "word": "Twenty",
+   "start": 3.569,
+   "end": 3.809,
+   "line": 0
+  },
+  {
+   "word": "thousand",
+   "start": 3.848,
+   "end": 4.089,
+   "line": 0
+  },
+  {
+   "word": "of",
+   "start": 4.128,
+   "end": 4.249,
+   "line": 0
+  },
+  {
+   "word": "them.",
+   "start": 4.268,
+   "end": 4.75,
+   "line": 0
+  },
+  {
+   "word": "Two",
+   "start": 5.128,
+   "end": 5.261,
+   "line": 1
+  },
+  {
+   "word": "years",
+   "start": 5.283,
+   "end": 5.416,
+   "line": 1
+  },
+  {
+   "word": "earlier,",
+   "start": 5.438,
+   "end": 5.904,
+   "line": 1
+  },
+  {
+   "word": "Richard",
+   "start": 5.979,
+   "end": 6.246,
+   "line": 1
+  },
+  {
+   "word": "James",
+   "start": 6.289,
+   "end": 6.555,
+   "line": 1
+  },
+  {
+   "word": "is",
+   "start": 6.599,
+   "end": 6.732,
+   "line": 1
+  },
+  {
+   "word": "a",
+   "start": 6.754,
+   "end": 6.887,
+   "line": 1
+  },
+  {
+   "word": "shipyard",
+   "start": 6.908,
+   "end": 7.175,
+   "line": 1
+  },
+  {
+   "word": "engineer",
+   "start": 7.218,
+   "end": 7.617,
+   "line": 1
+  },
+  {
+   "word": "in",
+   "start": 7.682,
+   "end": 7.816,
+   "line": 1
+  },
+  {
+   "word": "Philadelphia.",
+   "start": 7.837,
+   "end": 8.769,
+   "line": 1
+  },
+  {
+   "word": "His",
+   "start": 9.041,
+   "end": 9.185,
+   "line": 2
+  },
+  {
+   "word": "job:",
+   "start": 9.208,
+   "end": 9.568,
+   "line": 2
+  },
+  {
+   "word": "stop",
+   "start": 9.626,
+   "end": 9.77,
+   "line": 2
+  },
+  {
+   "word": "a",
+   "start": 9.793,
+   "end": 9.937,
+   "line": 2
+  },
+  {
+   "word": "warship's",
+   "start": 9.961,
+   "end": 10.248,
+   "line": 2
+  },
+  {
+   "word": "instruments",
+   "start": 10.295,
+   "end": 10.726,
+   "line": 2
+  },
+  {
+   "word": "from",
+   "start": 10.797,
+   "end": 10.941,
+   "line": 2
+  },
+  {
+   "word": "shaking.",
+   "start": 10.964,
+   "end": 11.683,
+   "line": 2
+  },
+  {
+   "word": "A",
+   "start": 11.919,
+   "end": 12.141,
+   "line": 3
+  },
+  {
+   "word": "box",
+   "start": 12.178,
+   "end": 12.4,
+   "line": 3
+  },
+  {
+   "word": "of",
+   "start": 12.436,
+   "end": 12.659,
+   "line": 3
+  },
+  {
+   "word": "spare",
+   "start": 12.695,
+   "end": 12.917,
+   "line": 3
+  },
+  {
+   "word": "parts",
+   "start": 12.953,
+   "end": 13.176,
+   "line": 3
+  },
+  {
+   "word": "falls",
+   "start": 13.212,
+   "end": 13.434,
+   "line": 3
+  },
+  {
+   "word": "off",
+   "start": 13.471,
+   "end": 13.693,
+   "line": 3
+  },
+  {
+   "word": "his",
+   "start": 13.729,
+   "end": 13.951,
+   "line": 3
+  },
+  {
+   "word": "shelf.",
+   "start": 13.988,
+   "end": 14.877,
+   "line": 3
+  },
+  {
+   "word": "One",
+   "start": 15.143,
+   "end": 15.303,
+   "line": 4
+  },
+  {
+   "word": "spring",
+   "start": 15.329,
+   "end": 15.488,
+   "line": 4
+  },
+  {
+   "word": "does",
+   "start": 15.514,
+   "end": 15.674,
+   "line": 4
+  },
+  {
+   "word": "not",
+   "start": 15.7,
+   "end": 15.86,
+   "line": 4
+  },
+  {
+   "word": "roll.",
+   "start": 15.886,
+   "end": 16.525,
+   "line": 4
+  },
+  {
+   "word": "It",
+   "start": 16.629,
+   "end": 16.788,
+   "line": 4
+  },
+  {
+   "word": "walks.",
+   "start": 16.814,
+   "end": 17.453,
+   "line": 4
+  },
+  {
+   "word": "Two",
+   "start": 17.816,
+   "end": 17.935,
+   "line": 5
+  },
+  {
+   "word": "years.",
+   "start": 17.954,
+   "end": 18.428,
+   "line": 5
+  },
+  {
+   "word": "Eighty",
+   "start": 18.506,
+   "end": 18.743,
+   "line": 5
+  },
+  {
+   "word": "feet",
+   "start": 18.782,
+   "end": 18.9,
+   "line": 5
+  },
+  {
+   "word": "of",
+   "start": 18.92,
+   "end": 19.038,
+   "line": 5
+  },
+  {
+   "word": "steel.",
+   "start": 19.058,
+   "end": 19.532,
+   "line": 5
+  },
+  {
+   "word": "Ninety-eight",
+   "start": 19.609,
+   "end": 19.965,
+   "line": 5
+  },
+  {
+   "word": "coils.",
+   "start": 20.023,
+   "end": 20.498,
+   "line": 5
+  },
+  {
+   "word": "His",
+   "start": 20.695,
+   "end": 20.836,
+   "line": 6
+  },
+  {
+   "word": "wife",
+   "start": 20.859,
+   "end": 21.0,
+   "line": 6
+  },
+  {
+   "word": "Betty",
+   "start": 21.023,
+   "end": 21.306,
+   "line": 6
+  },
+  {
+   "word": "finds",
+   "start": 21.352,
+   "end": 21.493,
+   "line": 6
+  },
+  {
+   "word": "the",
+   "start": 21.516,
+   "end": 21.657,
+   "line": 6
+  },
+  {
+   "word": "name.",
+   "start": 21.68,
+   "end": 22.245,
+   "line": 6
+  },
+  {
+   "word": "Slinky.",
+   "start": 22.337,
+   "end": 23.043,
+   "line": 6
+  },
+  {
+   "word": "It",
+   "start": 23.158,
+   "end": 23.299,
+   "line": 6
+  },
+  {
+   "word": "means",
+   "start": 23.322,
+   "end": 23.463,
+   "line": 6
+  },
+  {
+   "word": "sleek.",
+   "start": 23.486,
+   "end": 24.051,
+   "line": 6
+  },
+  {
+   "word": "He",
+   "start": 24.263,
+   "end": 24.396,
+   "line": 7
+  },
+  {
+   "word": "borrows",
+   "start": 24.418,
+   "end": 24.685,
+   "line": 7
+  },
+  {
+   "word": "five",
+   "start": 24.728,
+   "end": 24.862,
+   "line": 7
+  },
+  {
+   "word": "hundred",
+   "start": 24.884,
+   "end": 25.15,
+   "line": 7
+  },
+  {
+   "word": "dollars.",
+   "start": 25.194,
+   "end": 25.861,
+   "line": 7
+  },
+  {
+   "word": "He",
+   "start": 25.97,
+   "end": 26.103,
+   "line": 7
+  },
+  {
+   "word": "makes",
+   "start": 26.125,
+   "end": 26.392,
+   "line": 7
+  },
+  {
+   "word": "four",
+   "start": 26.435,
+   "end": 26.569,
+   "line": 7
+  },
+  {
+   "word": "hundred.",
+   "start": 26.59,
+   "end": 27.257,
+   "line": 7
+  },
+  {
+   "word": "Nobody",
+   "start": 27.487,
+   "end": 27.932,
+   "line": 8
+  },
+  {
+   "word": "wants",
+   "start": 28.004,
+   "end": 28.152,
+   "line": 8
+  },
+  {
+   "word": "one.",
+   "start": 28.177,
+   "end": 28.77,
+   "line": 8
+  },
+  {
+   "word": "A",
+   "start": 28.866,
+   "end": 29.014,
+   "line": 8
+  },
+  {
+   "word": "store",
+   "start": 29.038,
+   "end": 29.187,
+   "line": 8
+  },
+  {
+   "word": "owner",
+   "start": 29.211,
+   "end": 29.507,
+   "line": 8
+  },
+  {
+   "word": "laughs",
+   "start": 29.556,
+   "end": 29.704,
+   "line": 8
+  },
+  {
+   "word": "at",
+   "start": 29.728,
+   "end": 29.876,
+   "line": 8
+  },
+  {
+   "word": "him.",
+   "start": 29.9,
+   "end": 30.493,
+   "line": 8
+  },
+  {
+   "word": "An",
+   "start": 30.71,
+   "end": 30.858,
+   "line": 9
+  },
+  {
+   "word": "old",
+   "start": 30.882,
+   "end": 31.031,
+   "line": 9
+  },
+  {
+   "word": "beat-up",
+   "start": 31.055,
+   "end": 31.351,
+   "line": 9
+  },
+  {
+   "word": "spring?",
+   "start": 31.4,
+   "end": 31.993,
+   "line": 9
+  },
+  {
+   "word": "Kids",
+   "start": 32.089,
+   "end": 32.238,
+   "line": 9
+  },
+  {
+   "word": "want",
+   "start": 32.262,
+   "end": 32.41,
+   "line": 9
+  },
+  {
+   "word": "lights.",
+   "start": 32.434,
+   "end": 33.027,
+   "line": 9
+  },
+  {
+   "word": "Gimbels",
+   "start": 33.244,
+   "end": 33.541,
+   "line": 10
+  },
+  {
+   "word": "takes",
+   "start": 33.589,
+   "end": 33.885,
+   "line": 10
+  },
+  {
+   "word": "a",
+   "start": 33.934,
+   "end": 34.082,
+   "line": 10
+  },
+  {
+   "word": "chance.",
+   "start": 34.106,
+   "end": 34.699,
+   "line": 10
+  },
+  {
+   "word": "Onto",
+   "start": 34.796,
+   "end": 35.092,
+   "line": 10
+  },
+  {
+   "word": "the",
+   "start": 35.14,
+   "end": 35.289,
+   "line": 10
+  },
+  {
+   "word": "shelf",
+   "start": 35.313,
+   "end": 35.461,
+   "line": 10
+  },
+  {
+   "word": "it",
+   "start": 35.485,
+   "end": 35.633,
+   "line": 10
+  },
+  {
+   "word": "goes.",
+   "start": 35.657,
+   "end": 36.25,
+   "line": 10
+  },
+  {
+   "word": "Plain",
+   "start": 36.467,
+   "end": 36.611,
+   "line": 11
+  },
+  {
+   "word": "paper,",
+   "start": 36.635,
+   "end": 37.14,
+   "line": 11
+  },
+  {
+   "word": "next",
+   "start": 37.222,
+   "end": 37.366,
+   "line": 11
+  },
+  {
+   "word": "to",
+   "start": 37.39,
+   "end": 37.534,
+   "line": 11
+  },
+  {
+   "word": "the",
+   "start": 37.557,
+   "end": 37.701,
+   "line": 11
+  },
+  {
+   "word": "bright",
+   "start": 37.725,
+   "end": 37.869,
+   "line": 11
+  },
+  {
+   "word": "toys.",
+   "start": 37.893,
+   "end": 38.47,
+   "line": 11
+  },
+  {
+   "word": "Nothing",
+   "start": 38.564,
+   "end": 38.852,
+   "line": 11
+  },
+  {
+   "word": "sells.",
+   "start": 38.899,
+   "end": 39.476,
+   "line": 11
+  },
+  {
+   "word": "So",
+   "start": 39.811,
+   "end": 39.967,
+   "line": 12
+  },
+  {
+   "word": "he",
+   "start": 39.992,
+   "end": 40.149,
+   "line": 12
+  },
+  {
+   "word": "builds",
+   "start": 40.174,
+   "end": 40.33,
+   "line": 12
+  },
+  {
+   "word": "a",
+   "start": 40.355,
+   "end": 40.511,
+   "line": 12
+  },
+  {
+   "word": "board.",
+   "start": 40.537,
+   "end": 41.161,
+   "line": 12
+  },
+  {
+   "word": "Tilts",
+   "start": 41.263,
+   "end": 41.419,
+   "line": 12
+  },
+  {
+   "word": "it.",
+   "start": 41.444,
+   "end": 42.069,
+   "line": 12
+  },
+  {
+   "word": "Lets",
+   "start": 42.17,
+   "end": 42.326,
+   "line": 12
+  },
+  {
+   "word": "it",
+   "start": 42.352,
+   "end": 42.508,
+   "line": 12
+  },
+  {
+   "word": "walk.",
+   "start": 42.533,
+   "end": 43.157,
+   "line": 12
+  },
+  {
+   "word": "Four",
+   "start": 43.379,
+   "end": 43.472,
+   "line": 13
+  },
+  {
+   "word": "hundred",
+   "start": 43.487,
+   "end": 43.672,
+   "line": 13
+  },
+  {
+   "word": "springs.",
+   "start": 43.702,
+   "end": 44.073,
+   "line": 13
+  },
+  {
+   "word": "Ninety",
+   "start": 44.133,
+   "end": 44.411,
+   "line": 13
+  },
+  {
+   "word": "minutes.",
+   "start": 44.456,
+   "end": 45.012,
+   "line": 13
+  },
+  {
+   "word": "By",
+   "start": 45.363,
+   "end": 45.543,
+   "line": 14
+  },
+  {
+   "word": "New",
+   "start": 45.572,
+   "end": 45.752,
+   "line": 14
+  },
+  {
+   "word": "Year,",
+   "start": 45.781,
+   "end": 46.23,
+   "line": 14
+  },
+  {
+   "word": "twenty",
+   "start": 46.303,
+   "end": 46.663,
+   "line": 14
+  },
+  {
+   "word": "thousand",
+   "start": 46.721,
+   "end": 47.081,
+   "line": 14
+  },
+  {
+   "word": "walk",
+   "start": 47.139,
+   "end": 47.319,
+   "line": 14
+  },
+  {
+   "word": "out",
+   "start": 47.348,
+   "end": 47.528,
+   "line": 14
+  },
+  {
+   "word": "of",
+   "start": 47.557,
+   "end": 47.737,
+   "line": 14
+  },
+  {
+   "word": "the",
+   "start": 47.766,
+   "end": 47.946,
+   "line": 14
+  },
+  {
+   "word": "store.",
+   "start": 47.975,
+   "end": 48.694,
+   "line": 14
+  },
+  {
+   "word": "He",
+   "start": 48.931,
+   "end": 49.069,
+   "line": 15
+  },
+  {
+   "word": "never",
+   "start": 49.092,
+   "end": 49.369,
+   "line": 15
+  },
+  {
+   "word": "changed",
+   "start": 49.414,
+   "end": 49.691,
+   "line": 15
+  },
+  {
+   "word": "the",
+   "start": 49.736,
+   "end": 49.874,
+   "line": 15
+  },
+  {
+   "word": "spring.",
+   "start": 49.897,
+   "end": 50.45,
+   "line": 15
+  },
+  {
+   "word": "Not",
+   "start": 50.54,
+   "end": 50.679,
+   "line": 15
+  },
+  {
+   "word": "once.",
+   "start": 50.701,
+   "end": 51.255,
+   "line": 15
+  },
+  {
+   "word": "The",
+   "start": 51.645,
+   "end": 51.81,
+   "line": 16
+  },
+  {
+   "word": "product",
+   "start": 51.837,
+   "end": 52.166,
+   "line": 16
+  },
+  {
+   "word": "was",
+   "start": 52.22,
+   "end": 52.384,
+   "line": 16
+  },
+  {
+   "word": "the",
+   "start": 52.411,
+   "end": 52.576,
+   "line": 16
+  },
+  {
+   "word": "same.",
+   "start": 52.603,
+   "end": 53.262,
+   "line": 16
+  },
+  {
+   "word": "Only",
+   "start": 53.369,
+   "end": 53.698,
+   "line": 16
+  },
+  {
+   "word": "the",
+   "start": 53.752,
+   "end": 53.917,
+   "line": 16
+  },
+  {
+   "word": "board",
+   "start": 53.944,
+   "end": 54.108,
+   "line": 16
+  },
+  {
+   "word": "was",
+   "start": 54.135,
+   "end": 54.3,
+   "line": 16
+  },
+  {
+   "word": "new.",
+   "start": 54.327,
+   "end": 54.986,
+   "line": 16
+  },
+  {
+   "word": "Nobody",
+   "start": 55.213,
+   "end": 55.658,
+   "line": 17
+  },
+  {
+   "word": "buys",
+   "start": 55.73,
+   "end": 55.879,
+   "line": 17
+  },
+  {
+   "word": "a",
+   "start": 55.903,
+   "end": 56.051,
+   "line": 17
+  },
+  {
+   "word": "spring.",
+   "start": 56.075,
+   "end": 56.668,
+   "line": 17
+  },
+  {
+   "word": "They",
+   "start": 56.765,
+   "end": 56.913,
+   "line": 17
+  },
+  {
+   "word": "buy",
+   "start": 56.937,
+   "end": 57.086,
+   "line": 17
+  },
+  {
+   "word": "the",
+   "start": 57.11,
+   "end": 57.258,
+   "line": 17
+  },
+  {
+   "word": "walk.",
+   "start": 57.282,
+   "end": 57.875,
+   "line": 17
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "line": 0,
+   "words": "Christmas, 1945. Americans are buying a spring.",
+   "start": 0.0,
+   "end": 2.589,
+   "start_frame": 0,
+   "end_frame": 62
+  },
+  {
+   "id": "S2",
+   "line": 0,
+   "words": "A dollar each. Twenty thousand of them.",
+   "start": 2.589,
+   "end": 5.128,
+   "start_frame": 62,
+   "end_frame": 123
+  },
+  {
+   "id": "S3",
+   "line": 1,
+   "words": "Two years earlier, Richard James is a shipyard engineer in Philadelphia.",
+   "start": 5.128,
+   "end": 9.041,
+   "start_frame": 123,
+   "end_frame": 217
+  },
+  {
+   "id": "S4",
+   "line": 2,
+   "words": "His job: stop a warship's instruments from shaking.",
+   "start": 9.041,
+   "end": 11.92,
+   "start_frame": 217,
+   "end_frame": 286
+  },
+  {
+   "id": "S5",
+   "line": 3,
+   "words": "A box of spare parts falls off his shelf.",
+   "start": 11.919,
+   "end": 15.142,
+   "start_frame": 286,
+   "end_frame": 363
+  },
+  {
+   "id": "S6",
+   "line": 4,
+   "words": "One spring does not",
+   "start": 15.143,
+   "end": 15.886,
+   "start_frame": 363,
+   "end_frame": 381
+  },
+  {
+   "id": "S7",
+   "line": 4,
+   "words": "roll. It walks.",
+   "start": 15.886,
+   "end": 17.817,
+   "start_frame": 381,
+   "end_frame": 428
+  },
+  {
+   "id": "S8",
+   "line": 5,
+   "words": "Two years. Eighty feet of steel. Ninety-eight coils.",
+   "start": 17.816,
+   "end": 20.695,
+   "start_frame": 428,
+   "end_frame": 497
+  },
+  {
+   "id": "S9",
+   "line": 6,
+   "words": "His wife Betty finds the name. Slinky. It means sleek.",
+   "start": 20.695,
+   "end": 24.263,
+   "start_frame": 497,
+   "end_frame": 582
+  },
+  {
+   "id": "S10",
+   "line": 7,
+   "words": "He borrows five hundred dollars. He makes four hundred.",
+   "start": 24.263,
+   "end": 27.486,
+   "start_frame": 582,
+   "end_frame": 660
+  },
+  {
+   "id": "S11",
+   "line": 8,
+   "words": "Nobody wants one. A",
+   "start": 27.487,
+   "end": 29.038,
+   "start_frame": 660,
+   "end_frame": 697
+  },
+  {
+   "id": "S12",
+   "line": 8,
+   "words": "store owner laughs at him.",
+   "start": 29.038,
+   "end": 30.71,
+   "start_frame": 697,
+   "end_frame": 737
+  },
+  {
+   "id": "S13",
+   "line": 9,
+   "words": "An old beat-up spring? Kids want lights.",
+   "start": 30.71,
+   "end": 33.244,
+   "start_frame": 737,
+   "end_frame": 798
+  },
+  {
+   "id": "S14",
+   "line": 10,
+   "words": "Gimbels takes a chance. Onto the shelf it goes.",
+   "start": 33.244,
+   "end": 36.467,
+   "start_frame": 798,
+   "end_frame": 875
+  },
+  {
+   "id": "S15",
+   "line": 11,
+   "words": "Plain paper, next to",
+   "start": 36.467,
+   "end": 37.557,
+   "start_frame": 875,
+   "end_frame": 901
+  },
+  {
+   "id": "S16",
+   "line": 11,
+   "words": "the bright toys. Nothing sells.",
+   "start": 37.557,
+   "end": 39.81,
+   "start_frame": 901,
+   "end_frame": 955
+  },
+  {
+   "id": "S17",
+   "line": 12,
+   "words": "So he builds a board.",
+   "start": 39.811,
+   "end": 41.263,
+   "start_frame": 955,
+   "end_frame": 990
+  },
+  {
+   "id": "S18",
+   "line": 12,
+   "words": "Tilts it. Lets it walk.",
+   "start": 41.263,
+   "end": 43.379,
+   "start_frame": 990,
+   "end_frame": 1041
+  },
+  {
+   "id": "S19",
+   "line": 13,
+   "words": "Four hundred",
+   "start": 43.379,
+   "end": 43.702,
+   "start_frame": 1041,
+   "end_frame": 1049
+  },
+  {
+   "id": "S20",
+   "line": 13,
+   "words": "springs. Ninety minutes.",
+   "start": 43.702,
+   "end": 45.363,
+   "start_frame": 1049,
+   "end_frame": 1089
+  },
+  {
+   "id": "S21",
+   "line": 14,
+   "words": "By New Year, twenty thousand walk out of the store.",
+   "start": 45.363,
+   "end": 48.931,
+   "start_frame": 1089,
+   "end_frame": 1174
+  },
+  {
+   "id": "S22",
+   "line": 15,
+   "words": "He never changed the spring. Not once.",
+   "start": 48.931,
+   "end": 51.645,
+   "start_frame": 1174,
+   "end_frame": 1239
+  },
+  {
+   "id": "S23",
+   "line": 16,
+   "words": "The product was the same. Only the board was new.",
+   "start": 51.645,
+   "end": 55.213,
+   "start_frame": 1239,
+   "end_frame": 1325
+  },
+  {
+   "id": "S24",
+   "line": 17,
+   "words": "Nobody buys a spring.",
+   "start": 55.213,
+   "end": 56.765,
+   "start_frame": 1325,
+   "end_frame": 1362
+  },
+  {
+   "id": "S25",
+   "line": 17,
+   "words": "They buy the walk.",
+   "start": 56.765,
+   "end": 58.472,
+   "start_frame": 1362,
+   "end_frame": 1403
+  }
+ ],
+ "events": {
+  "drop": 317,
+  "walk": 404,
+  "coil": 481,
+  "refuse": 709,
+  "shelf": 848,
+  "tilt": 990,
+  "walk2": 1021,
+  "rush": 1059,
+  "crowd": 1111,
+  "turn": 1281,
+  "last": 1375
+ }
+}

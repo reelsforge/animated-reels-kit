@@ -1,0 +1,544 @@
+{
+ "slug": "slinky",
+ "title": "The spring that failed at its job",
+ "logline": "A naval engineer invents a spring that is useless at its job and perfect as a toy. Nothing about the spring changes: what changes is that people finally see it move.",
+ "story_check": {
+  "true_and_checkable": true,
+  "hard_numbers": [
+   "1943",
+   "80 feet",
+   "98 coils",
+   "$500",
+   "400",
+   "90 minutes",
+   "20,000",
+   "$1"
+  ],
+  "twist_in_one_line": "A spring built to stop a warship shaking became a toy because a man built a board and let it walk.",
+  "opening_image_strange_alone": true,
+  "every_beat_showable": true,
+  "staged_with_existing_library": "yes: workshop, store, stage, one hero, a buyer, a crowd, the spring"
+ },
+ "facts_to_verify": [
+  {
+   "claim": "1943: Richard Thompson James, a mechanical engineer, worked at the Cramp Shipbuilding Co. in Philadelphia",
+   "source": "Philadelphia Encyclopedia, 'Slinky'",
+   "url": "https://philadelphiaencyclopedia.org/essays/slinky/"
+  },
+  {
+   "claim": "His task was a spring to keep shipboard instruments steady in rough seas",
+   "source": "PBS American Experience, 'Slinky'",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "The idea came from a spring that fell and 'walked' rather than rolled",
+   "source": "PBS American Experience; Philadelphia Encyclopedia",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "Two years of testing metal and proportions before a workable spring",
+   "source": "PBS American Experience; Philadelphia Encyclopedia",
+   "url": "https://philadelphiaencyclopedia.org/essays/slinky/"
+  },
+  {
+   "claim": "The original used about 80 feet of high-carbon steel wire, coiled 98 times",
+   "source": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "Betty James chose the name from a dictionary: 'slinky', sleek and graceful",
+   "source": "PBS American Experience; Philadelphia Encyclopedia",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "A $500 loan; the first batch was 400 hand-made Slinkys",
+   "source": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "Most Philadelphia stores refused it; one owner mocked it as 'an old beat up spring'",
+   "source": "PBS American Experience, quoting the Delaware County Daily Times",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "Gimbels took it for the 1945 holiday season, wrapped in parchment paper, selling badly at first",
+   "source": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "A live demonstration on a sloped board sold 400 in the first 90 minutes",
+   "source": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "Nearly 20,000 sold by the end of the 1945 holiday season, at a dollar each",
+   "source": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  },
+  {
+   "claim": "The spring's design did not change after the demonstration: the demo was the change",
+   "source": "PBS American Experience (sales follow the demonstration, not a redesign)",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/slinky/"
+  }
+ ],
+ "fact_check": {
+  "date": "2026-12-12",
+  "safe_numbers": "Twenty thousand is stated as 'twenty thousand' (sources say nearly 20,000). The 80 feet and 98 coils are given as the original's, not as a constant. The store owner's line is paraphrased, not quoted.",
+  "dropped": [
+   "the $500 loan's exact purpose",
+   "the 100 million sold in ten years",
+   "the 1960 departure: true but not needed for this lesson"
+  ],
+  "verdict": "every claim in the script traces to PBS American Experience or the Encyclopedia of Greater Philadelphia; nothing is invented"
+ },
+ "script": [
+  "Christmas, 1945. Americans are buying a spring. A dollar each. Twenty thousand of them.",
+  "Two years earlier, Richard James is a shipyard engineer in Philadelphia.",
+  "His job: stop a warship's instruments from shaking.",
+  "A box of spare parts falls off his shelf.",
+  "One spring does not roll. It walks.",
+  "Two years. Eighty feet of steel. Ninety-eight coils.",
+  "His wife Betty finds the name. Slinky. It means sleek.",
+  "He borrows five hundred dollars. He makes four hundred.",
+  "Nobody wants one. A store owner laughs at him.",
+  "An old beat-up spring? Kids want lights.",
+  "Gimbels takes a chance. Onto the shelf it goes.",
+  "Plain paper, next to the bright toys. Nothing sells.",
+  "So he builds a board. Tilts it. Lets it walk.",
+  "Four hundred springs. Ninety minutes.",
+  "By New Year, twenty thousand walk out of the store.",
+  "He never changed the spring. Not once.",
+  "The product was the same. Only the board was new.",
+  "Nobody buys a spring. They buy the walk."
+ ],
+ "segments": [
+  {
+   "text": "Christmas, 1945. Americans are buying a spring. A dollar each. Twenty thousand of them.",
+   "shots": 2,
+   "gap": 0.3
+  },
+  {
+   "text": "Two years earlier, Richard James is a shipyard engineer in Philadelphia.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "His job: stop a warship's instruments from shaking.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "A box of spare parts falls off his shelf.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "One spring does not roll. It walks.",
+   "shots": 2,
+   "gap": 0.26
+  },
+  {
+   "text": "Two years. Eighty feet of steel. Ninety-eight coils.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "His wife Betty finds the name. Slinky. It means sleek.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "He borrows five hundred dollars. He makes four hundred.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "Nobody wants one. A store owner laughs at him.",
+   "shots": 2,
+   "gap": 0.12
+  },
+  {
+   "text": "An old beat-up spring? Kids want lights.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "Gimbels takes a chance. Onto the shelf it goes.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "Plain paper, next to the bright toys. Nothing sells.",
+   "shots": 2,
+   "gap": 0.24
+  },
+  {
+   "text": "So he builds a board. Tilts it. Lets it walk.",
+   "shots": 2,
+   "gap": 0.12
+  },
+  {
+   "text": "Four hundred springs. Ninety minutes.",
+   "shots": 2,
+   "gap": 0.26
+  },
+  {
+   "text": "By New Year, twenty thousand walk out of the store.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "He never changed the spring. Not once.",
+   "shots": 1,
+   "gap": 0.3
+  },
+  {
+   "text": "The product was the same. Only the board was new.",
+   "shots": 1,
+   "gap": 0.12
+  },
+  {
+   "text": "Nobody buys a spring. They buy the walk.",
+   "shots": 2,
+   "gap": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "line": 0,
+   "framing": 1,
+   "on_screen": "wide",
+   "expression": "store, year card 1945, crowd, a spring on a shelf",
+   "action": "-",
+   "camera": "camera pushes in",
+   "set": "store"
+  },
+  {
+   "id": "S2",
+   "line": 0,
+   "framing": 2,
+   "on_screen": "insert",
+   "expression": "a spring and a one-dollar card",
+   "action": "-",
+   "camera": "the card settles",
+   "set": "store"
+  },
+  {
+   "id": "S3",
+   "line": 1,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "Richard at his desk, tired",
+   "action": "tired",
+   "camera": "push in",
+   "set": "workshop"
+  },
+  {
+   "id": "S4",
+   "line": 2,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "a riveted instrument plate, Richard pointing",
+   "action": "-",
+   "camera": "push in on the plate",
+   "set": "workshop"
+  },
+  {
+   "id": "S5",
+   "line": 3,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "a parts box falls off the shelf",
+   "action": "tired",
+   "camera": "the box drops on 'falls'",
+   "set": "workshop"
+  },
+  {
+   "id": "S6",
+   "line": 4,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "the spring on the floor",
+   "action": "-",
+   "camera": "it rolls over and stands on 'walks'",
+   "set": "workshop"
+  },
+  {
+   "id": "S7",
+   "line": 4,
+   "framing": 2,
+   "on_screen": "close",
+   "expression": "Richard's face",
+   "action": "idea",
+   "camera": "the expression snaps",
+   "set": "workshop"
+  },
+  {
+   "id": "S8",
+   "line": 5,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "the spring stretched, a tag reading 98 COILS",
+   "action": "-",
+   "camera": "push in",
+   "set": "stage"
+  },
+  {
+   "id": "S9",
+   "line": 6,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "Richard and a sign reading SLINKY",
+   "action": "proud",
+   "camera": "push in",
+   "set": "workshop"
+  },
+  {
+   "id": "S10",
+   "line": 7,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "a banknote, a clipboard reading 400, a spring",
+   "action": "-",
+   "camera": "push in",
+   "set": "stage"
+  },
+  {
+   "id": "S11",
+   "line": 8,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "Richard with a spring, nobody buying",
+   "action": "tired",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S12",
+   "line": 8,
+   "framing": 2,
+   "on_screen": "close",
+   "expression": "the buyer, unimpressed",
+   "action": "sceptical",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S13",
+   "line": 9,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "the buyer beside the spring",
+   "action": "sceptical",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S14",
+   "line": 10,
+   "framing": 1,
+   "on_screen": "wide",
+   "expression": "Gimbels toys sign over the counter",
+   "action": "-",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S15",
+   "line": 11,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "the spring in plain paper on the shelf",
+   "action": "-",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S16",
+   "line": 11,
+   "framing": 2,
+   "on_screen": "medium",
+   "expression": "the empty sloped board",
+   "action": "-",
+   "camera": "push in",
+   "set": "store"
+  },
+  {
+   "id": "S17",
+   "line": 12,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "the board built, a spring at the top",
+   "action": "-",
+   "camera": "push in",
+   "set": "workshop"
+  },
+  {
+   "id": "S18",
+   "line": 12,
+   "framing": 2,
+   "on_screen": "insert",
+   "expression": "the spring walking down the board",
+   "action": "-",
+   "camera": "it walks on 'walk'",
+   "set": "workshop"
+  },
+  {
+   "id": "S19",
+   "line": 13,
+   "framing": 1,
+   "on_screen": "insert",
+   "expression": "an order form and a stamp",
+   "action": "-",
+   "camera": "push in",
+   "set": "stage"
+  },
+  {
+   "id": "S20",
+   "line": 13,
+   "framing": 2,
+   "on_screen": "insert",
+   "expression": "a card reading 90 MINUTES and a tick",
+   "action": "-",
+   "camera": "push in",
+   "set": "stage"
+  },
+  {
+   "id": "S21",
+   "line": 14,
+   "framing": 1,
+   "on_screen": "wide",
+   "expression": "a crowd and a newspaper headline, 20,000 sold",
+   "action": "-",
+   "camera": "pull out",
+   "set": "store"
+  },
+  {
+   "id": "S22",
+   "line": 15,
+   "framing": 1,
+   "on_screen": "close",
+   "expression": "Richard, flat",
+   "action": "flat",
+   "camera": "pull out",
+   "set": "workshop"
+  },
+  {
+   "id": "S23",
+   "line": 16,
+   "framing": 1,
+   "on_screen": "medium",
+   "expression": "the same spring twice: on a shelf, on a board",
+   "action": "-",
+   "camera": "push in",
+   "set": "stage"
+  },
+  {
+   "id": "S24",
+   "line": 17,
+   "framing": 1,
+   "on_screen": "close",
+   "expression": "Richard, grinning",
+   "action": "grin",
+   "camera": "push in",
+   "set": "workshop"
+  },
+  {
+   "id": "S25",
+   "line": 17,
+   "framing": 2,
+   "on_screen": "end card",
+   "expression": "two lines of text",
+   "action": "-",
+   "camera": "slow push",
+   "set": "stage"
+  }
+ ],
+ "cast": {
+  "richard": "bust: tired, idea, grin, flat; figure: point",
+  "buyer": "bust: sceptical",
+  "crowd": "three shoppers, silhouette only"
+ },
+ "colour_script": [
+  "workshop: cold blue-grey, one warm lamp",
+  "store: warm brown and cream, bright toy blocks",
+  "stage: near-black, so a single object reads"
+ ],
+ "end_card": {
+  "line1": "Your product is the spring.",
+  "line2": "Your brand is the walk."
+ },
+ "sources": [
+  "https://www.pbs.org/wgbh/americanexperience/features/slinky/",
+  "https://philadelphiaencyclopedia.org/essays/slinky/"
+ ],
+ "events": [
+  {
+   "id": "drop",
+   "line": 3,
+   "w": "falls",
+   "edge": "start"
+  },
+  {
+   "id": "walk",
+   "line": 4,
+   "w": "walks",
+   "edge": "start"
+  },
+  {
+   "id": "coil",
+   "line": 5,
+   "w": "coils",
+   "edge": "start"
+  },
+  {
+   "id": "refuse",
+   "line": 8,
+   "w": "laughs",
+   "edge": "start"
+  },
+  {
+   "id": "shelf",
+   "line": 10,
+   "w": "shelf",
+   "edge": "start"
+  },
+  {
+   "id": "tilt",
+   "line": 12,
+   "w": "Tilts",
+   "edge": "start"
+  },
+  {
+   "id": "walk2",
+   "line": 12,
+   "w": "walk",
+   "edge": "start"
+  },
+  {
+   "id": "rush",
+   "line": 13,
+   "w": "Ninety",
+   "edge": "start"
+  },
+  {
+   "id": "crowd",
+   "line": 14,
+   "w": "twenty",
+   "edge": "start"
+  },
+  {
+   "id": "turn",
+   "line": 16,
+   "w": "Only",
+   "edge": "start"
+  },
+  {
+   "id": "last",
+   "line": 17,
+   "w": "walk",
+   "edge": "start"
+  }
+ ]
+}
