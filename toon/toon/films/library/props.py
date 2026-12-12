@@ -271,11 +271,23 @@ def ship_plate(text: str = "") -> Sprite:
 
 
 def end_card(line1: str, line2: str) -> Sprite:
+    """Two short lines, fitted to the frame width.
+
+    Text with a fill and a stroke on the same element paints the stroke over the
+    fill and eats the letterforms, so each line is drawn as a stroke pass and
+    then a fill pass, and both are sized to fit inside 940 units.
+    """
+    def fit(text: str, size: float, factor: float = 0.60) -> float:
+        widest = len(text) * size * factor
+        return size * min(1.0, 900.0 / max(widest, 1))
+
     def draw(doc: svg.Doc) -> None:
-        doc.add(svg.text(0, -120, line1.upper(), 84, "sans-serif", fill=S.ACCENT,
-                         stroke=S.INK, sw=12))
-        doc.add(svg.text(0, -30, line2.upper(), 62, "sans-serif", fill=S.PAPER,
-                         stroke=S.INK, sw=9))
+        s1 = fit(line1.upper(), 84)
+        s2 = fit(line2.upper(), 62)
+        doc.add(svg.outlined_text(0, -120, line1.upper(), s1, "sans-serif",
+                                  fill=S.ACCENT, outline=S.INK, width=9))
+        doc.add(svg.outlined_text(0, -20, line2.upper(), s2, "sans-serif",
+                                  fill=S.PAPER, outline=S.INK, width=7))
     return Sprite("end_card", draw, w=980, h=220)
 
 
