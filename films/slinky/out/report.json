@@ -1,0 +1,14 @@
+{
+ "film": "films/slinky/out/slinky.mp4",
+ "instagram": null,
+ "contact_sheet": "films/slinky/out/review/slinky_contact.png",
+ "duration": 58.5,
+ "size_mb": 10.05,
+ "video": {
+  "codec_name": "h264",
+  "width": 1080,
+  "height": 1920,
+  "r_frame_rate": "24/1"
+ },
+ "voice": "silent"
+}

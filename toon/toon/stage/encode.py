@@ -32,7 +32,7 @@ def upload_copy(src: Path, dst: Path, crf: int = 20) -> Path:
     """The Instagram copy: same picture, smaller, faststart."""
     src, dst = Path(src), Path(dst)
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(src),
-           "-c:v", "libx264", "-crf", str(crf), "-preset", "slow",
+           "-c:v", "libx264", "-crf", str(crf), "-preset", "medium",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
            "-movflags", "+faststart", str(dst)]
     p = subprocess.run(cmd, capture_output=True, text=True)
