@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "word": "This",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "word": "box",
+   "start": 0.48,
+   "end": 0.76
+  },
+  {
+   "word": "is",
+   "start": 0.76,
+   "end": 1.04
+  },
+  {
+   "word": "drawn",
+   "start": 1.04,
+   "end": 1.32
+  },
+  {
+   "word": "entirely",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "in",
+   "start": 1.6,
+   "end": 1.88
+  },
+  {
+   "word": "code.",
+   "start": 1.88,
+   "end": 2.16
+  },
+  {
+   "word": "Every",
+   "start": 2.0,
+   "end": 2.3
+  },
+  {
+   "word": "line",
+   "start": 2.3,
+   "end": 2.6
+  },
+  {
+   "word": "is",
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "word": "a",
+   "start": 2.9,
+   "end": 3.2
+  },
+  {
+   "word": "Python",
+   "start": 3.2,
+   "end": 3.5
+  },
+  {
+   "word": "string.",
+   "start": 3.5,
+   "end": 3.8
+  }
+ ],
+ "duration": 2.0
+}

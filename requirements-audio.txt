@@ -1,0 +1,8 @@
+# Narration, timing and sound. All local, all CPU, no paid API.
+# kokoro is the voice the guide specifies; it runs on CPU with torch.
+kokoro>=0.9.4
+soundfile>=0.12
+torch>=2.2
+# Word-level timings measured from the rendered voice, instead of estimated
+# from phoneme counts. Optional: align.py falls back cleanly when it is absent.
+faster-whisper>=1.0

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+films/*/out/frames/
+films/*/out/review/*.png
+films/*/out/still_*.png
+films/*/out/check_frame.png
+audio/*.wav
+films/*/audio/*.wav
+!films/*/out/reference.png
+.DS_Store

@@ -1,0 +1,8 @@
+# The frame layer. Nothing here generates an image: these read and write
+# pixels that Python drew as SVG.
+numpy>=1.24
+Pillow>=10.0
+
+# Development fallback rasteriser, used only where librsvg2-bin cannot be
+# installed. The production path is the rsvg-convert binary.
+cairosvg>=2.7 ; sys_platform == "linux"

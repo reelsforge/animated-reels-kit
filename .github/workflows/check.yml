@@ -1,0 +1,49 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            librsvg2-bin ffmpeg fontconfig \
+            fonts-dejavu-core fonts-liberation fonts-urw-base35 \
+            fonts-mplus fonts-roboto-slab fonts-courier-prime \
+            fonts-league-spartan fonts-gfs-didot
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Check the machine
+        run: python3 tools/check_setup.py
+
+      - name: Render one frame with rsvg-convert
+        run: |
+          cd toon
+          PYTHONPATH=. python3 -m toon.stage.render toon.films.smoke_test.film \
+            --still 12 -o ../films/smoke-test/out/ci_still.png
+
+      - name: Render the installation test film
+        run: |
+          cd toon
+          PYTHONPATH=. python3 -m toon.stage.render toon.films.smoke_test.film --workers 2
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-test
+          path: |
+            films/smoke-test/out/ci_still.png
+            films/smoke-test/out/smoke_test.mp4
