@@ -93,10 +93,22 @@ def main(film_dir: str, scratch: bool = False) -> int:
     bed = bed[:len(voice)]
 
     mix = (bed * 0.5 + voice) if scratch else (duck(bed, voice) + voice)
+    peak = float(np.max(np.abs(mix))) if len(mix) else 0.0
+    if peak < 1e-5:
+        raise SystemExit(
+            "the mix is silent: narration, score and effects are all empty. "
+            f"narration={len(voice)/synth.SR:.2f}s bed={len(bed)/synth.SR:.2f}s. "
+            "Run the audio build with a voice before mixing.")
     pre = audio / "premix.wav"
     synth.write_wav(pre, mix / (np.max(np.abs(mix)) or 1.0) * 0.7)
     final = audio / ("scratch_mix.wav" if scratch else "mix.wav")
-    stats = loudnorm(pre, final)
+    first = measure(pre)
+    if first["lufs"] is None or first["lufs"] < -60:
+        print(f"WARN: premix measures {first['lufs']} LUFS; writing it unnormalised")
+        final.write_bytes(pre.read_bytes())
+        stats = first
+    else:
+        stats = loudnorm(pre, final)
     report = {"mix": str(final), "duration": round(total, 2), "lufs": stats["lufs"],
               "true_peak": stats["true_peak"],
               "voice_margin_db": round(voice_margin(voice, bed), 1),

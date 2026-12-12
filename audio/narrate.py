@@ -50,11 +50,26 @@ def _espeak_available() -> bool:
     return shutil.which("espeak-ng") is not None or shutil.which("espeak") is not None
 
 
-def pick_backend(requested: str = "auto") -> str:
+def _why_unavailable(mod: str) -> str:
+    try:
+        __import__(mod)
+        return f"{mod}: imported"
+    except Exception as exc:                      # noqa: BLE001
+        return f"{mod}: {type(exc).__name__}: {exc}"
+
+
+def pick_backend(requested: str = "auto", verbose: bool = True) -> str:
+    """Choose the voice. A fallback says why: a silent film must never be a surprise."""
     if requested != "auto":
         return requested
     if _kokoro_available():
         return "kokoro"
+    if verbose:
+        import sys as _sys
+        print("kokoro is not usable here, so the narration falls back. Reasons:",
+              file=_sys.stderr)
+        for mod in ("kokoro", "soundfile", "torch"):
+            print("  " + _why_unavailable(mod), file=_sys.stderr)
     if _espeak_available():
         return "espeak"
     return "silent"
